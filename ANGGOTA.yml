@@ -6,14 +6,14 @@ kelas: ti23pa
 topik: t3
 anggota:
   - github: charlos8
-    nama: "[Charlos Ferdinand Demello Hutagaol]"
-    peran: "[A1]"
+    nama: "[Charlos]"
+    peran: "[Data dan Anotasi]"
   - github: fadhil195
-    nama: "[Fadhi Luki Pratama]"
-    peran: "[A2]"
+    nama: "[Fadhil]"
+    peran: "[preprocessing dan metode klasik]"
   - github: Firgiii
     nama: "[Firgiawan]"
-    peran: "[A3]"
+    peran: "[Metode Modern]"
   - github: UtzaReginald
     nama: "[Utza Reginald]"
-    peran: "[A4]"
+    peran: "[Evaluasi dan Demo]"
